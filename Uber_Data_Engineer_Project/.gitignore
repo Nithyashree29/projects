@@ -1,0 +1,9 @@
+# Virtaul environment
+venv/
+env/
+.venv/
+
+
+#Environment Variables
+.env
+.env.loacl
